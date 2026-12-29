@@ -206,10 +206,13 @@
 
   function drawCloud(ctx, x, y, w, base, hi) {
     x = Math.round(x);
-    px(ctx, x + 5, y, w - 12, 1, hi);
-    px(ctx, x + 2, y + 1, w - 4, 2, base);
-    px(ctx, x, y + 3, w - 2, 2, base);
-    px(ctx, x + 3, y + 5, w - 10, 1, "#1c0e45");
+    px(ctx, x + Math.round(w * 0.3), y, Math.round(w * 0.34), 1, hi);
+    px(ctx, x + 5, y + 1, w - 12, 1, hi);
+    px(ctx, x + 2, y + 1, 3, 1, base);
+    px(ctx, x + w - 9, y + 1, 7, 1, base);
+    px(ctx, x + 1, y + 2, w - 2, 2, base);
+    px(ctx, x, y + 4, w - 1, 1, base);
+    px(ctx, x + 4, y + 5, w - 9, 1, "#1c0e45");
   }
 
   function cloudX(base, t, speed) {
@@ -314,7 +317,7 @@
     }
 
     // Bus de combat
-    var bx = Math.round(((t * 5 + 110) % 152) - 36);
+    var bx = Math.round(((t * 5 + 40) % 152) - 36);
     var by = 21 + Math.round(Math.sin(t * 2.1));
     drawBus(ctx, bx, by, t);
   }
