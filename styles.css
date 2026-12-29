@@ -236,15 +236,20 @@ body.is-booting .cabinet {
 
 .sound-toggle {
   flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 38px;
+  min-width: 44px;
   font-family: var(--font-pixel);
-  font-size: clamp(0.56rem, 1.45vw, 0.68rem);
+  font-size: clamp(0.6rem, 1.6vw, 0.72rem);
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--amber);
   background: #140c2c;
   border: 2px solid var(--amber);
   border-radius: 0;
-  padding: 0.55em 0.7em 0.45em;
+  padding: 0.6em 0.85em 0.5em;
   box-shadow: 3px 3px 0 #000;
   cursor: pointer;
   -webkit-tap-highlight-color: transparent;
@@ -349,6 +354,7 @@ body.is-booting .cabinet {
   font-size: clamp(0.95rem, 2.2vw, 1.06rem);
   line-height: 1.62;
   color: var(--ink-soft);
+  text-wrap: balance;
 }
 
 .insert-coin {
@@ -546,16 +552,26 @@ body.is-booting .cabinet {
 
 .game__meta {
   font-family: var(--font-mono);
-  font-size: 0.8rem;
+  font-size: 0.82rem;
   line-height: 1.45;
   letter-spacing: 0.01em;
   color: var(--muted);
 }
 
-.game__via {
-  color: var(--ink-soft);
+.game__genre {
   white-space: nowrap;
-  border-bottom: 1px dotted var(--accent);
+}
+
+.game__via {
+  display: inline-block;
+  white-space: nowrap;
+  color: var(--ink);
+}
+
+.game__via::before {
+  content: "·";
+  margin-right: 0.35em;
+  color: var(--muted);
 }
 
 .game__play {
