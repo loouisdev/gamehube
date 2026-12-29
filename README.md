@@ -15,7 +15,8 @@ une salle d'arcade rétro où l'on choisit entre deux jeux.
 - `script.js` : bips de survol (Web Audio, désactivables), petits dessins pixel qui
   bougent dans les écrans, animation d'allumage.
 - `assets/fonts/gamehube-pixel.woff2` : police pixel maison (« Gamehube Pixel »,
-  dessinée à la main pour ce site, 5×7 pixels).
+  dessinée à la main pour ce site, 5×7 pixels). `tools/build_font.py` permet de la
+  régénérer.
 - `favicon.svg` : icône pixel.
 
 ## Sans service externe
